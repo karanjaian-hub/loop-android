@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A ring, not a filled circle, to literally read as "Loop", kept
+         within the ~66-72dp safe zone (centered on a 108x108 canvas) so
+         the outer edge survives circular/squircle/rounded-square masking
+         on different launchers. -->
+    <path
+        android:fillType="evenOdd"
+        android:pathData="M54,20 A34,34 0 1 1 53.9,20 Z M54,32 A22,22 0 1 0 54.1,32 Z"
+        android:fillColor="#FAF6F0" />
+</vector>

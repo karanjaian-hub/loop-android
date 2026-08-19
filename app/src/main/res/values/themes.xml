@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.Loop" parent="Theme.AppCompat.DayNight.NoActionBar" />
+
+    <!-- Splash theme, set as MainActivity's manifest theme. postSplashScreenTheme
+         is what the SplashScreen library switches to automatically once
+         installSplashScreen() in MainActivity decides the splash is done,
+         no manual theme-swapping code needed. -->
+    <style name="Theme.Loop.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0F3D33</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Loop</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+## Loop has no backend and needs no API keys or URLs here.
+## This file exists only so a future contributor knows where the
+## Android SDK path goes, and where a cloud-backup key would live
+## if that feature is ever added (see proposal Backlog, not planned for v1).
+sdk.dir=/path/to/your/android-sdk

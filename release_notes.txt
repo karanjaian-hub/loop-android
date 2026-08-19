@@ -1,0 +1,1 @@
+UI/UX modernization: 4-tab bottom nav + FAB on Today for Add (replacing 5-tab layout), TopAppBar on every screen, Card-based TaskRow with type icons, AddItemScreen restructured into Details/Schedule/Sound card sections.

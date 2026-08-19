@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- cache-path, not external-path: label/prescription photos are
+         transient scan inputs, never meant to persist or be user-visible
+         in a gallery -->
+    <cache-path name="label_photos" path="label_photos/" />
+</paths>
